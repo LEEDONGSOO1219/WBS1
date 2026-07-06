@@ -1,0 +1,160 @@
+import type { WBSTask } from '../types';
+
+export const defaultTasks: WBSTask[] = [
+  {
+    id: '1',
+    level: 0,
+    category: '기획',
+    name: '프로젝트 준비 및 요구사항 분석',
+    assignee: '김기획',
+    startDate: '2026-07-01',
+    endDate: '2026-07-05',
+    progress: 100,
+    status: '완료',
+    notes: '요구사항 정의서 최종 컨펌 완료'
+  },
+  {
+    id: '1.1',
+    level: 1,
+    category: '기획',
+    name: '시장 조사 및 벤치마킹',
+    assignee: '김기획',
+    startDate: '2026-07-01',
+    endDate: '2026-07-03',
+    progress: 100,
+    status: '완료',
+    notes: '경쟁사 3사 UI/UX 분석 완료'
+  },
+  {
+    id: '1.2',
+    level: 1,
+    category: '기획',
+    name: '기능 상세 명세서 작성',
+    assignee: '김기획',
+    startDate: '2026-07-03',
+    endDate: '2026-07-05',
+    progress: 100,
+    status: '완료',
+    notes: '피드백 반영 후 완료'
+  },
+  {
+    id: '2',
+    level: 0,
+    category: 'UI/UX',
+    name: 'UI/UX 디자인 및 프로토타이핑',
+    assignee: '이디자',
+    startDate: '2026-07-06',
+    endDate: '2026-07-15',
+    progress: 60,
+    status: '진행중',
+    notes: '피그마 시안 제작 중'
+  },
+  {
+    id: '2.1',
+    level: 1,
+    category: 'UI/UX',
+    name: '메인 화면 및 공통 UI 디자인',
+    assignee: '이디자',
+    startDate: '2026-07-06',
+    endDate: '2026-07-10',
+    progress: 90,
+    status: '진행중',
+    notes: '피드백 수정안 1차 적용 완료'
+  },
+  {
+    id: '2.2',
+    level: 1,
+    category: 'UI/UX',
+    name: '상세 및 설정 화면 디자인',
+    assignee: '이디자',
+    startDate: '2026-07-11',
+    endDate: '2026-07-15',
+    progress: 30,
+    status: '진행중',
+    notes: '대시보드 기획안에 맞춰 작업 중'
+  },
+  {
+    id: '3',
+    level: 0,
+    category: '개발',
+    name: '핵심 기능 및 퍼블리싱',
+    assignee: '박개발',
+    startDate: '2026-07-16',
+    endDate: '2026-08-10',
+    progress: 10,
+    status: '진행중',
+    notes: '기획/디자인 산출물 기반 작업 시작'
+  },
+  {
+    id: '3.1',
+    level: 1,
+    category: '퍼블리싱',
+    name: '마크업 및 Tailwind 컴포넌트 구현',
+    assignee: '최마크',
+    startDate: '2026-07-16',
+    endDate: '2026-07-25',
+    progress: 30,
+    status: '진행중',
+    notes: '공통 스타일 가이드 정의 완료'
+  },
+  {
+    id: '3.2',
+    level: 1,
+    category: '백엔드',
+    name: '구글 시트 연동 API 및 로직 개발',
+    assignee: '박개발',
+    startDate: '2026-07-26',
+    endDate: '2026-08-02',
+    progress: 0,
+    status: '대기',
+    notes: 'OAuth 인증 세팅 완료 대기'
+  },
+  {
+    id: '3.3',
+    level: 1,
+    category: '프론트엔드',
+    name: '간트 차트 및 WBS 관리 시스템 구현',
+    assignee: '정풀스',
+    startDate: '2026-08-01',
+    endDate: '2026-08-10',
+    progress: 0,
+    status: '대기',
+    notes: '디자인 가이드 대기'
+  },
+  {
+    id: '4',
+    level: 0,
+    category: '테스트',
+    name: '종합 테스트 및 배포 준비',
+    assignee: '강검증',
+    startDate: '2026-08-11',
+    endDate: '2026-08-20',
+    progress: 0,
+    status: '대기',
+    notes: ''
+  },
+  {
+    id: '4.1',
+    level: 1,
+    category: '테스트',
+    name: '통합 QA 및 버그 픽스',
+    assignee: '강검증',
+    startDate: '2026-08-11',
+    endDate: '2026-08-15',
+    progress: 0,
+    status: '대기',
+    notes: ''
+  },
+  {
+    id: '4.2',
+    level: 1,
+    category: '배포',
+    name: '프로덕션 환경 배포 및 오픈',
+    assignee: '정풀스',
+    startDate: '2026-08-16',
+    endDate: '2026-08-20',
+    progress: 0,
+    status: '대기',
+    notes: '서버 트래픽 검증 완료 후 진행'
+  }
+];

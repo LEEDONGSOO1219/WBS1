@@ -1,0 +1,6 @@
+{
+  "name": "Excel WBS Tracker",
+  "description": "A simple Excel-like Work Breakdown Structure (WBS) application that tracks development percentage and overall progress, synchronized in real-time with Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
